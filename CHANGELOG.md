@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.3.1](https://github.com/surveyjs/custom-widgets/compare/v3.3.0...v3.3.1) (2026-12-08)
+
 ## [3.3.0](https://github.com/surveyjs/custom-widgets/compare/v3.2.8...v3.3.0) (2026-12-02)
 
 ### [3.2.8](https://github.com/surveyjs/custom-widgets/compare/v3.2.7...v3.2.8) (2026-11-26)
